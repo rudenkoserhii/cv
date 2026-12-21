@@ -1,6 +1,6 @@
 {
-  "short_name": "Rudenko Serhii",
-  "name": "Rudenko Serhii CV",
+  "short_name": "Serhii Rudenko",
+  "name": "Serhii Rudenko — Full-Stack Developer CV",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#123456",
+  "background_color": "#123456"
 }

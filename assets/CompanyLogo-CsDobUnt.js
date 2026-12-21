@@ -1,0 +1,1 @@
+import{o as e}from"./index-w8R23MWt.js";var t=e();function n({src:e,alt:n,size:r=36,className:i}){let a=`h-${r/4} w-${r/4}`;return t.jsx(`img`,{src:e,alt:n,width:r,height:r,className:`shrink-0 rounded-lg bg-white/95 object-contain p-0.5 ${a} ${i??``}`})}export{n as t};
