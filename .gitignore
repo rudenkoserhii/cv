@@ -1,6 +1,4 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-#Junk
+# IDE
 .vscode/
 .idea/
 
@@ -11,9 +9,13 @@
 
 # testing
 /coverage
+/playwright-report
+/test-results
+/blob-report
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store

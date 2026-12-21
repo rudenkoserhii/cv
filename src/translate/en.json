@@ -1,0 +1,203 @@
+{
+  "brand": {
+    "name": "Serhii Rudenko",
+    "role": "Software Engineer",
+    "roleShort": "software engineer",
+    "location": "Ukraine · Remote",
+    "tagline": "Backend Software Engineer focused on fintech, payment systems, and distributed architectures. Building reliable backend services with Go, Node.js, TypeScript, and modern infrastructure technologies.",
+    "portraitAlt": "Portrait of Serhii Rudenko, Software Engineer"
+  },
+  "nav": {
+    "label": "Primary navigation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "home": "Home",
+    "about": "About",
+    "education": "Education",
+    "experience": "Experience",
+    "portfolio": "Portfolio",
+    "skills": "Skills",
+    "languageGroup": "Language selection",
+    "skipToContent": "Skip to main content"
+  },
+  "actions": {
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me",
+    "contacts": "Contacts",
+    "printSummary": "Print / Save PDF",
+    "printNow": "Print / PDF",
+    "close": "Close",
+    "back": "Back",
+    "stackTechnologies": "Tech Stack",
+    "visitSocial": "Visit Serhii on {{name}}",
+    "openExternal": "{{name}} (opens in a new tab)",
+    "prevCertificate": "Previous certificate",
+    "nextCertificate": "Next certificate",
+    "goToCertificate": "Show certificate {{index}}: {{name}}"
+  },
+  "sections": {
+    "about": "About me",
+    "recommendations": "Recommendations",
+    "education": "Education",
+    "certificates": "Licenses & Certificates",
+    "experience": "Work experience",
+    "portfolio": "Portfolio",
+    "skills": "Skills",
+    "techSkills": "Tech Skills",
+    "softSkills": "Soft Skills",
+    "contacts": "Contacts",
+    "phone": "Phone",
+    "email": "Email",
+    "loading": "Loading section…",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "An unexpected error occurred while rendering this view.",
+    "reload": "Reload page",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home",
+    "roleNotFound": "Role details were not found.",
+    "skillCategoryNotFound": "Skill category was not found."
+  },
+  "employmentTypes": {
+    "fullTime": "Full-time",
+    "selfEmployed": "Self-employed",
+    "internship": "Internship"
+  },
+  "about": {
+    "p1": "I'm a software engineer with a background in backend development and a focus on fintech.",
+    "p2": "I enjoy building reliable software, solving complex technical challenges, and working on products that deliver real value. Over the years, I've gained experience working with different technologies, teams, and business domains.",
+    "p3": "I value a pragmatic approach to engineering, continuous learning, clear communication, and collaboration. I believe good software comes from understanding both the technical challenges and the needs of the business."
+  },
+  "recommendations": {
+    "volodymyr": {
+      "role": "Team Lead — RIA.com",
+      "date": "November 2024",
+      "quote": "Highly responsible developer motivated by results who never shies away from new challenges and complex tasks. Strong code quality, deep stack knowledge, great communication, and a true team player."
+    },
+    "kateryna": {
+      "role": "Product & Growth Marketing Manager",
+      "date": "November 2024",
+      "quote": "The developer every team wants to have. Always ready to tackle complex or urgent bugs with a clear, structured, results-oriented approach. A reliable partner who supports the whole team."
+    },
+    "nadiia": {
+      "role": "Email Marketing Manager",
+      "date": "November 2024",
+      "quote": "A real pleasure to work with — always one step ahead, finding effective solutions even for the toughest tasks. Technical competence and teamwork made a huge contribution to the project."
+    }
+  },
+  "dates": {
+    "sep1998": "September 1998",
+    "may2003": "May 2003",
+    "dec2006": "December 2006",
+    "feb2022": "February 2022",
+    "apr2022": "April 2022",
+    "may2022": "May 2022",
+    "mar2023": "March 2023",
+    "sep2023": "September 2023",
+    "nov2023": "November 2023",
+    "dec2023": "December 2023",
+    "feb2024": "February 2024",
+    "apr2024": "April 2024",
+    "dec2024": "December 2024",
+    "jan2025": "January 2025",
+    "mar2026": "March 2026",
+    "now": "Present"
+  },
+  "places": {
+    "dnipro": "Dnipro",
+    "ukraine": "Ukraine",
+    "portugal": "Portugal",
+    "remote": "Remote",
+    "singapore": "Singapore",
+    "poland": "Poland"
+  },
+  "education": {
+    "diit": {
+      "name": "Ukrainian State University of Science and Technologies",
+      "speciality": "Master's degree — Organization & Management of Railway Transport"
+    },
+    "goit": {
+      "name": "GoIT",
+      "speciality": "Full-Stack Developer"
+    }
+  },
+  "certificates": {
+    "efset": "EF SET English 94/100 (C1 Advanced)",
+    "zenbit": "ZenBit Full-Stack Internship",
+    "goit": "GoIT Full-Stack Course"
+  },
+  "companies": {
+    "llmapi": "LLM API",
+    "spendbase": "Spendbase",
+    "ria": "RIA.com",
+    "freelance": "Freelance",
+    "zenbit": "ZenBit Tech",
+    "betrbeta": "BetrBeta",
+    "pegas": "Pegas"
+  },
+  "experience": {
+    "llmapi": {
+      "position": "Software Engineer",
+      "r1": "Engineering reliable software infrastructure and clean, scalable backend architecture.",
+      "r2": "Applying strong software design principles to turn complex backend requirements into high-performance services."
+    },
+    "spendbase": {
+      "position": "Software Engineer",
+      "r1": "Design, develop, and maintain the backend architecture for the core product.",
+      "r2": "Building production APIs and backend services with Node.js and Express.js."
+    },
+    "ria": {
+      "position": "Full-Stack Engineer",
+      "r1": "Developed backend APIs with Node.js (Koa) and frontend interfaces with Vue, integrating clients and databases.",
+      "r2": "Implemented and maintained message queues using RabbitMQ.",
+      "r3": "Scheduled background jobs and automation tasks with Agenda and cron.",
+      "r4": "Ensured code quality through comprehensive unit testing and DevOps process automation."
+    },
+    "freelance": {
+      "position": "Full-Stack Developer",
+      "r1": "Developed TypeScript and JavaScript backend APIs with Node.js (Express.js and NestJS).",
+      "r2": "Built responsive front-end applications with React and Next.js, integrating databases and GCP services.",
+      "r3": "Collaborated cross-functionally to scope, design, and deliver new product features."
+    },
+    "zenbit": {
+      "position": "Full-Stack Developer",
+      "r1": "Worked in a daily Scrum workflow with standups and weekly sprint planning.",
+      "r2": "Independently delivered full-stack features within an agile engineering team.",
+      "r3": "Built applications with React, Redux, NestJS, TypeScript, and MySQL.",
+      "r4": "Collaborated closely with a team lead for code reviews and technical mentorship.",
+      "r5": "Maintained clean, structured, and readable code through daily code reviews."
+    },
+    "betrbeta": {
+      "position": "Software Engineer Intern",
+      "r1": "Developed features in TypeScript and JavaScript (Node.js).",
+      "r2": "Built and maintained Node.js REST APIs and front-end interfaces with React and Next.js.",
+      "r3": "Implemented integrations between front-end clients, databases, and Google Cloud Platform (GCP)."
+    },
+    "pegas": {
+      "position": "Business Owner",
+      "r1": "Delegated responsibilities and supervised daily business operations.",
+      "r2": "Hired, trained, mentored, and evaluated staff to deliver attentive customer service.",
+      "r3": "Resolved customer and team escalations quickly and constructively.",
+      "r4": "Analyzed processes, implemented operational strategies, and achieved profitability targets."
+    }
+  },
+  "portfolio": {
+    "team": "Team Project",
+    "individual": "Individual Project",
+    "previewAlt": "Preview screenshot of {{name}} project"
+  },
+  "softSkills": {
+    "communication": "Communication",
+    "leadership": "Leadership",
+    "adaptability": "Adaptability",
+    "problemSolving": "Problem Solving",
+    "creativity": "Creativity",
+    "workEthic": "Work Ethic",
+    "timeManagement": "Time Management",
+    "teamwork": "Teamwork"
+  },
+  "contacts": {
+    "emailAlt": "Email icon",
+    "messengersAlt": "Available messengers: Telegram, Viber, WhatsApp"
+  }
+}
